@@ -23,6 +23,7 @@
 */
 
 use MediaWiki\Hook\ParserFirstCallInitHook;
+use MediaWiki\Html\Html;
 
 if (!defined('MEDIAWIKI')) {
 	die();
